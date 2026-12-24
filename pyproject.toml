@@ -14,7 +14,7 @@ authors = [
 ]
 dependencies = [
   "humanize>=4.16",
-  "pysnmp>=7.1.22",
+  "pysnmp>=7.1.38",
   "rich>=15.0",
 ]
 
